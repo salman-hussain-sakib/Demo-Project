@@ -1,4 +1,4 @@
-# Salman Hussain Sakib — Portfolio
+# Demo — Portfolio
 
 ![Made with Vite](https://img.shields.io/badge/Built%20with-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Vanilla JS](https://img.shields.io/badge/Vanilla-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
