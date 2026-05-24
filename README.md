@@ -1,4 +1,9 @@
-# 🟢 Salman Hussain Sakib — Portfolio
+# Salman Hussain Sakib — Portfolio
+
+![Made with Vite](https://img.shields.io/badge/Built%20with-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Vanilla JS](https://img.shields.io/badge/Vanilla-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Live-4ade80?style=for-the-badge)
 
 A modern, high-performance personal portfolio website built with **Vite + Vanilla JS**, featuring a dark theme, interactive particle constellation background, smooth animations, and fully responsive design.
 
